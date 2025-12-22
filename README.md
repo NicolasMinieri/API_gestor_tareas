@@ -27,3 +27,9 @@ Forma parte de mis proyectos personales mientras curso la Tecnicatura en Program
 | POST  | /addtask            | Crear tarea                         |
 | PUT   | /editTaskDates      | Editar una tarea                    |
 | DELETE| /taskDelete/:id_task| Eliminar tarea                      |
+
+## 🔗 Endpoints Auth
+| Método | Endpoint            | Descripción                         |
+|-------|---------------------|-------------------------------------|
+| POST  | /login/send_login   | Autenticarse                        |
+| PUT   | /login/register     | Registrar un usuario                |
