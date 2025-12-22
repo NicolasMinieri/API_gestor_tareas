@@ -31,5 +31,5 @@ Forma parte de mis proyectos personales mientras curso la Tecnicatura en Program
 ## 🔗 Endpoints Auth
 | Método | Endpoint            | Descripción                         |
 |-------|---------------------|-------------------------------------|
-| POST  | /login/send_login   | Autenticarse                        |
+| POST  | /login/send_login   | Autenticacion y generación de JWT   |
 | PUT   | /login/register     | Registrar un usuario                |
