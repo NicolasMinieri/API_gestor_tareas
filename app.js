@@ -50,7 +50,7 @@ app.use(routesLogin);
 
 //middleware creado por mi
 app.use(middlewares.middleware_jwt);
-//aca usamos las rutas ya creadas con sus funciones y todo funcionando
+//aca usamos las rutas ya creadas con sus   funciones y todo funcionando
 app.use(routesHome);
 
 require('./task_manager/task_manager.js');
