@@ -18,3 +18,11 @@ Forma parte de mis proyectos personales mientras curso la Tecnicatura en Program
 -Eliminar tareas
 
 -Persistencia de datos (MySQL)
+
+## 🔗 Endpoints principales
+Método	Endpoint	            Descripción
+GET	    /taskConsultUpdate	    Obtener tareas de un usuario
+GET	    /tasks/:id	            Obtener tarea por ID
+POST	/addtask	            Crear tarea
+PUT	    /editTaskDates	        Editar una tarea
+DELETE	/taskDelete/:id_task	Eliminar tarea
